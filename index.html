@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakesh | Java Backend Developer</title>
+    <meta name="description" content="Java Backend Developer portfolio showcasing Java, Spring Boot, SQL and backend projects.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #111c32;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        section {
+            padding: 75px 10%;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 58px);
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        .highlight {
+            color: #38bdf8;
+        }
+
+        .hero p, .description {
+            color: #94a3b8;
+            max-width: 700px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 22px;
+            background: #0284c7;
+            color: white;
+            border-radius: 7px;
+            text-decoration: none;
+            width: fit-content;
+        }
+
+        h2.section-title {
+            font-size: 30px;
+            color: #38bdf8;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 10px 16px;
+            border-radius: 7px;
+        }
+
+        .card h3 {
+            color: #f8fafc;
+            margin-bottom: 10px;
+        }
+
+        .card p, .card li {
+            color: #94a3b8;
+        }
+
+        .card ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        .links a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin-right: 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+            background: #111c32;
+        }
+
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 6px;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Rakesh.</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <p class="highlight">HELLO, I'M RAKESH</p>
+
+    <h1>
+        Java Backend<br>
+        <span class="highlight">Developer</span>
+    </h1>
+
+    <p>
+        I have 3 years of professional experience in banking
+        applications and production operations. I am developing
+        backend solutions using Java, Spring Boot, REST APIs
+        and SQL.
+    </p>
+
+    <a class="button" href="#projects">Explore My Projects</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+        <p>
+            I am a Computer Science Engineering graduate with
+            professional experience in enterprise banking
+            applications.
+
+            My experience includes application troubleshooting,
+            SQL queries, database validation, production
+            monitoring and batch job operations.
+
+            I am focused on growing as a Java Backend Developer
+            by building practical applications using Java,
+            Spring Boot, Hibernate and REST APIs.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+        <span>Core Java</span>
+        <span>Java 8</span>
+        <span>OOP Concepts</span>
+        <span>Collections</span>
+        <span>Exception Handling</span>
+        <span>Spring Boot</span>
+        <span>Spring MVC</span>
+        <span>REST APIs</span>
+        <span>Hibernate</span>
+        <span>Spring Data JPA</span>
+        <span>Oracle SQL</span>
+        <span>PL/SQL</span>
+        <span>MySQL</span>
+        <span>Git</span>
+        <span>Maven</span>
+        <span>Postman</span>
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Experience</h2>
+
+    <div class="card">
+        <h3>Banking Application Experience</h3>
+        <p>3 Years of Professional Experience</p>
+        <ul>
+            <li>Supported enterprise banking applications.</li>
+            <li>Investigated application issues using logs and SQL.</li>
+            <li>Worked with Oracle SQL and PL/SQL.</li>
+            <li>Monitored scheduled jobs and cron jobs.</li>
+            <li>Investigated production issues and supported resolution.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="card">
+        <h3>Banking Management REST API</h3>
+        <p class="highlight">Java | Spring Boot | Hibernate | MySQL</p>
+        <p>
+            Personal learning project – In Progress.
+            Building a backend application using layered
+            architecture, REST APIs and database integration.
+        </p>
+        <p>GitHub repository: Add your project link here.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+
+    <div class="card">
+        <p>
+            I am interested in Java Backend Developer
+            opportunities in Chennai.
+        </p>
+
+        <div class="links" style="margin-top:20px">
+            <a href="https://github.com/rakesh-3yearJavaDevloper"
+               target="_blank">GitHub</a>
+
+            <a href="https://www.linkedin.com/"
+               target="_blank">LinkedIn</a>
+
+            <a href="mailto:YOUR_EMAIL">Email Me</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Rakesh | Java Backend Developer</p>
+</footer>
+
+</body>
+</html>

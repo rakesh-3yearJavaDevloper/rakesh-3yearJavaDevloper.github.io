@@ -1,40 +1,792 @@
-% PROFESSIONAL EXPERIENCE
-\section{Professional Experience}
 
-\begin{twocolentry}{
-    July 2023 -- August 2026
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Java Backend Developer portfolio showcasing Java, Spring Boot, Microservices, REST APIs and enterprise application development.">
+<title>Rakesh | Java Backend Developer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #080d18;
+    --surface: #101827;
+    --surface2: #141f30;
+    --text: #edf4ff;
+    --muted: #94a3b8;
+    --accent: #49d6e8;
+    --border: rgba(255,255,255,.09);
 }
-    \textbf{Inspirisys Solutions Ltd.}\\
-    \textit{Enterprise Banking Applications | Pension and PPF Modules}
 
-    \textbf{Engineer -- Software}\\
-    \textit{January 2024 -- August 2026}
+* { margin:0; padding:0; box-sizing:border-box; }
 
-    \begin{highlights}
-        \item Developed and enhanced enterprise banking applications using Java, JSP, Servlets, AJAX and Oracle PL/SQL, implementing business logic and database integrations.
+html { scroll-behavior:smooth; }
 
-        \item Independently developed banking modules for pension penalty processing and Branch-to-CPPC request management, covering application workflows, database operations and reporting.
+body {
+    background:var(--bg);
+    color:var(--text);
+    font-family:'DM Sans',sans-serif;
+    line-height:1.7;
+}
 
-        \item Designed and optimized SQL queries, stored procedures and database operations to support business requirements and application performance.
+a { text-decoration:none; color:inherit; }
 
-        \item Investigated production issues through log analysis, root-cause analysis and Java code debugging, implementing fixes and functional enhancements.
+.container {
+    width:min(1100px,90%);
+    margin:auto;
+}
 
-        \item Managed application deployments, patch implementation, server configuration, SSL certificates, keystore management and scheduled batch processing.
+header {
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(8,13,24,.92);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid var(--border);
+}
 
-        \item Gained hands-on exposure to Spring Boot, REST APIs, Spring MVC, Spring Data JPA, Hibernate, dependency injection and layered backend architecture through development practice.
-    \end{highlights}
+nav {
+    height:75px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
 
-    \textbf{Engineer -- Software Trainee}\\
-    \textit{July 2023 -- December 2023}
+.logo {
+    font-family:'Space Grotesk',sans-serif;
+    font-size:23px;
+    font-weight:700;
+}
 
-    \begin{highlights}
-        \item Learned Core Java, OOP concepts, Collections, Exception Handling, JSP, Servlets and JDBC.
+.logo span { color:var(--accent); }
 
-        \item Gained practical experience in Oracle SQL, PL/SQL, database operations and stored procedures.
+.nav-links {
+    display:flex;
+    gap:28px;
+    list-style:none;
+    font-size:14px;
+    color:var(--muted);
+}
 
-        \item Worked with application logs, debugging tools and development environments to investigate application issues.
+.nav-links a:hover { color:var(--accent); }
 
-        \item Gained exposure to UAT/LIVE environments, application monitoring, deployment processes and enterprise banking workflows.
-    \end{highlights}
+.menu-btn {
+    display:none;
+    background:none;
+    color:white;
+    border:0;
+    font-size:25px;
+    cursor:pointer;
+}
 
-\end{twocolentry}
+.hero {
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    padding:100px 0;
+}
+
+.hero-grid {
+    display:grid;
+    grid-template-columns:1.5fr .8fr;
+    gap:50px;
+    align-items:center;
+}
+
+.eyebrow {
+    color:var(--accent);
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+h1,h2,h3 {
+    font-family:'Space Grotesk',sans-serif;
+}
+
+h1 {
+    font-size:clamp(42px,6vw,68px);
+    line-height:1.12;
+    margin:22px 0;
+    letter-spacing:-2px;
+}
+
+.gradient {
+    background:linear-gradient(90deg,#49d6e8,#8b9cff);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero p {
+    color:var(--muted);
+    font-size:17px;
+    max-width:600px;
+}
+
+.actions {
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.btn {
+    padding:12px 22px;
+    border-radius:7px;
+    font-weight:700;
+    font-size:14px;
+    display:inline-block;
+    transition:.2s;
+}
+
+.btn-primary {
+    background:var(--accent);
+    color:#06121b;
+}
+
+.btn-outline {
+    border:1px solid var(--border);
+    color:var(--text);
+}
+
+.btn:hover { transform:translateY(-3px); }
+
+.profile-card {
+    background:linear-gradient(145deg,#14263b,#0d1625);
+    border:1px solid var(--border);
+    border-radius:18px;
+    padding:35px;
+    text-align:center;
+}
+
+.avatar {
+    width:115px;
+    height:115px;
+    border-radius:50%;
+    margin:0 auto 20px;
+    background:linear-gradient(135deg,#49d6e8,#657bdf);
+    display:grid;
+    place-items:center;
+    color:#07111d;
+    font-size:40px;
+    font-weight:800;
+}
+
+.profile-card h3 { font-size:22px; }
+
+.profile-card p {
+    font-size:13px;
+    margin-top:5px;
+}
+
+.profile-meta {
+    border-top:1px solid var(--border);
+    margin-top:25px;
+    padding-top:20px;
+    text-align:left;
+    font-size:13px;
+    color:var(--muted);
+}
+
+.profile-meta div { margin:10px 0; }
+
+section { padding:90px 0; }
+
+.section-label {
+    color:var(--accent);
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.section-title {
+    font-size:36px;
+    margin:10px 0 15px;
+}
+
+.section-desc {
+    color:var(--muted);
+    max-width:650px;
+    margin-bottom:40px;
+}
+
+.about-grid {
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+    gap:35px;
+}
+
+.about-text p {
+    color:var(--muted);
+    margin-bottom:18px;
+}
+
+.info-card,.skill-card,.project-card,.experience-card {
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:25px;
+}
+
+.info-row {
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    padding:12px 0;
+    border-bottom:1px solid var(--border);
+    font-size:14px;
+}
+
+.info-row:last-child { border:0; }
+
+.info-row span { color:var(--muted); }
+
+.skills-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.skill-card h3 {
+    font-size:17px;
+    margin-bottom:15px;
+}
+
+.skill-card p {
+    color:var(--muted);
+    font-size:14px;
+}
+
+.tags {
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:15px;
+}
+
+.tag {
+    padding:6px 11px;
+    border:1px solid var(--border);
+    border-radius:5px;
+    background:var(--surface2);
+    color:#c6d5e8;
+    font-size:12px;
+}
+
+.timeline {
+    border-left:2px solid var(--border);
+    margin-left:8px;
+    padding-left:30px;
+}
+
+.experience-card {
+    position:relative;
+    margin-bottom:25px;
+}
+
+.experience-card::before {
+    content:"";
+    position:absolute;
+    left:-39px;
+    top:30px;
+    width:14px;
+    height:14px;
+    border-radius:50%;
+    background:var(--accent);
+}
+
+.experience-card h3 { font-size:19px; }
+
+.date {
+    color:var(--accent);
+    font-size:13px;
+    margin:5px 0 15px;
+}
+
+.experience-card ul {
+    padding-left:20px;
+    color:var(--muted);
+    font-size:14px;
+}
+
+.experience-card li { margin:8px 0; }
+
+.project-grid {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.project-card {
+    display:flex;
+    flex-direction:column;
+    transition:.25s;
+}
+
+.project-card:hover {
+    transform:translateY(-5px);
+    border-color:var(--accent);
+}
+
+.project-number {
+    color:var(--accent);
+    font-size:13px;
+    font-weight:700;
+}
+
+.project-card h3 {
+    margin:15px 0 10px;
+    font-size:21px;
+}
+
+.project-card p {
+    color:var(--muted);
+    font-size:14px;
+}
+
+.project-card .tags { margin-bottom:20px; }
+
+.project-links {
+    margin-top:auto;
+    display:flex;
+    gap:20px;
+    font-size:13px;
+    color:var(--accent);
+}
+
+.education-card {
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:25px;
+}
+
+.contact-box {
+    background:linear-gradient(135deg,#122a3b,#111c30);
+    border:1px solid var(--border);
+    padding:55px 30px;
+    text-align:center;
+    border-radius:18px;
+}
+
+.contact-box p {
+    color:var(--muted);
+    margin:15px auto 25px;
+    max-width:550px;
+}
+
+footer {
+    padding:30px 0;
+    border-top:1px solid var(--border);
+    text-align:center;
+    color:var(--muted);
+    font-size:13px;
+}
+
+@media(max-width:800px) {
+    .hero-grid,.about-grid { grid-template-columns:1fr; }
+    .profile-card { max-width:400px; }
+    .skills-grid { grid-template-columns:repeat(2,1fr); }
+    .nav-links {
+        display:none;
+        position:absolute;
+        top:75px;
+        left:0;
+        width:100%;
+        padding:25px;
+        background:var(--surface);
+        flex-direction:column;
+    }
+    .nav-links.active { display:flex; }
+    .menu-btn { display:block; }
+}
+
+@media(max-width:550px) {
+    .skills-grid,.project-grid { grid-template-columns:1fr; }
+    .section-title { font-size:29px; }
+    .hero { padding:70px 0; }
+    section { padding:65px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav class="container">
+        <a href="#" class="logo">RAKESH<span>.</span>DEV</a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container hero-grid">
+
+    <div>
+        <div class="eyebrow">Java Backend Developer</div>
+
+        <h1>
+            Building robust<br>
+            <span class="gradient">Backend Systems.</span>
+        </h1>
+
+        <p>
+            Java Backend Developer with 3 years of experience
+            building enterprise applications. Focused on Java,
+            Spring Boot, Microservices, REST APIs and scalable
+            backend architecture.
+        </p>
+
+        <div class="actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects ↗</a>
+            <a href="resume.pdf" class="btn btn-outline" download>Download Resume ↓</a>
+        </div>
+    </div>
+
+    <div class="profile-card">
+        <div class="avatar">RA</div>
+        <h3>Rakesh A.</h3>
+        <p>Java Backend Developer</p>
+
+        <div class="profile-meta">
+            <div>📍 Chennai, Tamil Nadu</div>
+            <div>💼 3 Years Experience</div>
+            <div>⚙ Java | Spring Boot | SQL</div>
+            <div>🟢 Open to Opportunities</div>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+    <div class="section-label">Introduction</div>
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-grid">
+        <div class="about-text">
+            <p>
+                I am a Java Backend Developer with 3 years of
+                professional experience in enterprise banking
+                applications.
+            </p>
+
+            <p>
+                My experience includes developing business
+                functionalities, implementing Java logic,
+                database integration, stored procedures,
+                application troubleshooting and deployment.
+            </p>
+
+            <p>
+                I focus on building maintainable backend
+                applications using Java, Spring Boot, REST APIs,
+                Hibernate and relational databases.
+            </p>
+
+            <p>
+                I continuously explore backend architecture,
+                microservices, application security and
+                performance optimization.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <div class="info-row">
+                <span>Experience</span><strong>3 Years</strong>
+            </div>
+            <div class="info-row">
+                <span>Primary Language</span><strong>Java</strong>
+            </div>
+            <div class="info-row">
+                <span>Backend</span><strong>Spring Boot</strong>
+            </div>
+            <div class="info-row">
+                <span>Database</span><strong>Oracle / MySQL</strong>
+            </div>
+            <div class="info-row">
+                <span>Education</span><strong>B.E. Computer Science</strong>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="container">
+    <div class="section-label">Technical Expertise</div>
+    <h2 class="section-title">Technical Skills</h2>
+    <p class="section-desc">
+        Technologies and engineering practices used to
+        design, develop and maintain backend applications.
+    </p>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>☕ Core Java</h3>
+            <p>Object-oriented programming and Java fundamentals.</p>
+            <div class="tags">
+                <span class="tag">Java 8+</span>
+                <span class="tag">Collections</span>
+                <span class="tag">Multithreading</span>
+                <span class="tag">Stream API</span>
+                <span class="tag">Exception Handling</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>⚙ Backend Development</h3>
+            <p>Enterprise backend services and API development.</p>
+            <div class="tags">
+                <span class="tag">Spring Boot</span>
+                <span class="tag">Spring MVC</span>
+                <span class="tag">Spring Security</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Microservices</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>🗄 ORM & Database</h3>
+            <p>Persistence, relational data and query optimization.</p>
+            <div class="tags">
+                <span class="tag">Hibernate</span>
+                <span class="tag">Spring Data JPA</span>
+                <span class="tag">Oracle</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">SQL</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>🧪 Testing</h3>
+            <p>Backend quality and automated testing.</p>
+            <div class="tags">
+                <span class="tag">JUnit 5</span>
+                <span class="tag">Mockito</span>
+                <span class="tag">Unit Testing</span>
+                <span class="tag">Integration Testing</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>🚀 DevOps & Messaging</h3>
+            <p>Application delivery and service communication.</p>
+            <div class="tags">
+                <span class="tag">Docker</span>
+                <span class="tag">Kafka</span>
+                <span class="tag">Jenkins</span>
+                <span class="tag">CI/CD</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>🛠 Development Tools</h3>
+            <p>Development, API testing and version control.</p>
+            <div class="tags">
+                <span class="tag">Git</span>
+                <span class="tag">GitHub</span>
+                <span class="tag">Maven</span>
+                <span class="tag">Postman</span>
+                <span class="tag">Swagger</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<div class="container">
+    <div class="section-label">Career Journey</div>
+    <h2 class="section-title">Professional Experience</h2>
+
+    <div class="timeline">
+
+        <div class="experience-card">
+            <h3>Engineer – Software</h3>
+            <div class="date">January 2024 – August 2026</div>
+            <strong>Inspirisys Solutions Ltd.</strong>
+            <ul>
+                <li>Developed and enhanced enterprise banking application features.</li>
+                <li>Implemented Java business logic and Oracle database operations.</li>
+                <li>Independently developed pension penalty and Branch-to-CPPC modules.</li>
+                <li>Worked on application debugging, production troubleshooting and deployments.</li>
+            </ul>
+        </div>
+
+        <div class="experience-card">
+            <h3>Engineer – Software Trainee</h3>
+            <div class="date">July 2023 – December 2023</div>
+            <strong>Inspirisys Solutions Ltd.</strong>
+            <ul>
+                <li>Learned enterprise Java application development.</li>
+                <li>Worked with Core Java, SQL, PL/SQL, JSP and Servlets.</li>
+                <li>Gained exposure to application monitoring and debugging.</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+    <div class="section-label">Selected Work</div>
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-desc">
+        Enterprise banking solutions and personal backend
+        engineering projects.
+    </p>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <div class="project-number">01 / PERSONAL PROJECT</div>
+            <h3>Banking Management REST API</h3>
+            <p>
+                A backend banking application implementing
+                customer management, account operations,
+                transaction processing and secure API access.
+            </p>
+            <div class="tags">
+                <span class="tag">Java</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">Spring Security</span>
+                <span class="tag">JWT</span>
+                <span class="tag">Hibernate</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/rakesh-3yearJavaDevloper" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">02 / PROFESSIONAL PROJECT</div>
+            <h3>Pension Penalty Processing</h3>
+            <p>
+                Banking functionality for pension late-payment
+                penalty calculations, reporting, database
+                processing and payment initiation.
+            </p>
+            <div class="tags">
+                <span class="tag">Java</span>
+                <span class="tag">JSP</span>
+                <span class="tag">AJAX</span>
+                <span class="tag">Oracle SQL</span>
+                <span class="tag">PL/SQL</span>
+            </div>
+            <div class="project-links">
+                <span>Enterprise Project</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">03 / PROFESSIONAL PROJECT</div>
+            <h3>Branch-to-CPPC Request Management</h3>
+            <p>
+                Request management workflow enabling branches
+                to submit issues, attach documents and track
+                request progress through reports.
+            </p>
+            <div class="tags">
+                <span class="tag">Java</span>
+                <span class="tag">Servlets</span>
+                <span class="tag">JSP</span>
+                <span class="tag">Oracle SQL</span>
+            </div>
+            <div class="project-links">
+                <span>Enterprise Project</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<div class="container">
+    <div class="section-label">Academic Background</div>
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-card">
+        <h3>Bachelor of Engineering – Computer Science</h3>
+        <p style="color:var(--muted);margin-top:8px">
+            Anna University, Chennai | 2022
+        </p>
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+    <div class="contact-box">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's Build Something Great.</h2>
+        <p>
+            Open to Java Backend Developer opportunities,
+            technical discussions and professional connections.
+        </p>
+
+        <div class="actions" style="justify-content:center">
+            <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-primary">Contact Me ↗</a>
+            <a href="https://github.com/rakesh-3yearJavaDevloper"
+               target="_blank" rel="noopener"
+               class="btn btn-outline">GitHub ↗</a>
+            <a href="https://www.linkedin.com/" 
+               target="_blank" rel="noopener"
+               class="btn btn-outline">LinkedIn ↗</a>
+        </div>
+    </div>
+</div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container">
+        © 2026 Rakesh A. | Java Backend Developer
+        <br>Designed with a focus on backend engineering.
+    </div>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("active");
+    });
+});
+</script>
+
+</body>
+</html>
